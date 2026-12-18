@@ -1,0 +1,93 @@
+(footprint "MiniTarget"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 1 -1.6 0)
+		(layer "F.Fab")
+		(uuid "e86ab30e-f7c7-44b6-8f3b-e4e764cdb5bb")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Value" "LinkLink Mini target"
+		(at 1 3 0)
+		(layer "F.Fab")
+		(uuid "a7b2888b-2ef2-4222-bbae-5d0b84790eda")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "1d8c3c45-868d-441e-91b6-ae009a78cf28")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "dfb149b1-e5fa-4b0f-b6b7-bb7c2dafec80")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(duplicate_pad_numbers_are_jumpers no)
+	(pad "" np_thru_hole circle
+		(at 3.96 0.635)
+		(size 1 1)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(uuid "31b6e09b-78ab-4f72-834e-cc05752600cf")
+	)
+	(pad "1" smd circle
+		(at 0 0)
+		(size 0.9 0.9)
+		(layers "F.Cu" "F.Mask")
+		(uuid "47700f5e-e136-4525-9a3d-c49bdd9ee055")
+	)
+	(pad "2" smd circle
+		(at 0 1.27)
+		(size 0.9 0.9)
+		(layers "F.Cu" "F.Mask")
+		(uuid "3d0de6c5-7b29-4a90-80c9-8d720246b96c")
+	)
+	(pad "3" smd circle
+		(at 1.27 0)
+		(size 0.9 0.9)
+		(layers "F.Cu" "F.Mask")
+		(uuid "64609150-8e5d-4c14-8a51-f45bd6241324")
+	)
+	(pad "4" smd circle
+		(at 1.27 1.27)
+		(size 0.9 0.9)
+		(layers "F.Cu" "F.Mask")
+		(uuid "5da1516b-b8e7-426e-9230-694312037f53")
+	)
+	(pad "5" smd circle
+		(at 2.54 0)
+		(size 0.9 0.9)
+		(layers "F.Cu" "F.Mask")
+		(uuid "c61823af-8909-431b-b86c-6dcedbe4a9d4")
+	)
+	(pad "6" smd circle
+		(at 2.54 1.27)
+		(size 0.9 0.9)
+		(layers "F.Cu" "F.Mask")
+		(uuid "d06da3c5-7f5b-4526-8be4-e06fbcf386fc")
+	)
+	(embedded_fonts no)
+)
